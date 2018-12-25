@@ -4,6 +4,8 @@ How do you work with links?
 
 How do you work with paths?
 
+How do you work with paragraphs?
+
 
 What is the : syntax in the html below?
 ``` html
