@@ -19,3 +19,4 @@ What is the : syntax in the html below?
   </div>
 </template>
 ```
+href="/jsonapi/node/page/{{ page.id }}": Interpolation inside attributes has been removed. Use v-bind or the colon shorthand instead. For example, instead of <div id="{{ val }}">, use <div :id="val">.
