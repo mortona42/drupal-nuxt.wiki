@@ -7,6 +7,7 @@ How do you work with paths?
 
 What is the : syntax in the html below?
 
+``` html
 <template>
   <div>
     <div class="columns" v-for="(column, rowIndex) in columns" :key="rowIndex">
@@ -16,3 +17,4 @@ What is the : syntax in the html below?
     </div>
   </div>
 </template>
+```
