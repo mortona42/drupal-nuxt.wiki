@@ -6,7 +6,6 @@ How do you work with paths?
 
 
 What is the : syntax in the html below?
-
 ``` html
 <template>
   <div>
