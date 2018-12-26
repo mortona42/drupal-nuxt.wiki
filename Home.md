@@ -7,10 +7,12 @@ Given drupal field text:
    { value: '<p>This is my dummy site.</p>\r\n',
      format: 'basic_html',
      processed: '<p>This is my dummy site.</p>',
-     summary: '' }},```
+     summary: '' }}
+```
 Use:
 ```html
-<div v-html="site.body.value" />```
+<div v-html="site.body.value" />
+```
 
 How do you work with links?
 
