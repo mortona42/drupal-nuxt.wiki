@@ -1,5 +1,7 @@
 Welcome to the drupal-nuxt wiki!
 
+***
+
 How do you print field text?
 Given drupal field text:
 ```
@@ -14,12 +16,7 @@ Use:
 <div v-html="site.body.value" />
 ```
 
-How do you work with links?
-
-How do you work with paths?
-
-How do you work with paragraphs?
-
+***
 
 What is the : syntax in the html below?
 ``` html
@@ -34,3 +31,13 @@ What is the : syntax in the html below?
 </template>
 ```
 href="/jsonapi/node/page/{{ page.id }}": Interpolation inside attributes has been removed. Use v-bind or the colon shorthand instead. For example, instead of `<div id="{{ val }}">`, use `<div :id="val">`.
+
+***
+
+How do you work with links?
+
+How do you work with paths?
+
+How do you work with paragraphs?
+
+
