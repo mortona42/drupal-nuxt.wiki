@@ -2,7 +2,7 @@ Welcome to the drupal-nuxt wiki!
 
 How do you print field text?
 Given drupal field text:
-```json
+```
 {body: 
    { value: '<p>This is my dummy site.</p>\r\n',
      format: 'basic_html',
