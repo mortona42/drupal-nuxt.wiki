@@ -43,6 +43,11 @@ href="/jsonapi/node/page/{{ page.id }}": Interpolation inside attributes has bee
 
 ***
 
+What is JSON API?
+It's a standard definition for API design. By building the front and back end according to this spec, we can achieve interoperability of data. The JSON API module for Drupal exposes all content entities as resources in the API, and links are provided to related entities such as the node author, or paragraphs. This repo demos a Nuxt app that consumes from Drupal's JSON API endpoints to create a high performance web app.
+
+***
+
 How do you work with links?
 
 How do you work with paths?
