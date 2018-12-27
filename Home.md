@@ -1,8 +1,14 @@
 Welcome to the drupal-nuxt wiki!
 
 ***
+How do you use site config data?
+You don't. Fake it by creating a custom block type and adding the fields you want for global config.
+Create a block with this type, and copy it's uuid into nuxt.config.js, in const siteUuid.
+The Site component is built to pull fields off this site block.
 
-How do you print field text?
+***
+
+How do you print a text field?
 Given drupal field text:
 ```
 {body: 
